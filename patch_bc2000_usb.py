@@ -42,7 +42,7 @@ KNOWN_FIRMWARE = [
     Firmware("BCF2000 1.10",
              "9c9a79cf54e0bcee6827db2c77f491663b4fdb9cd25006207c476418c67a98d3", 0x14,
              [0xE601, 0xE651, 0xE6B2, 0xE722],
-             "fba0c7c8550bcd30e3f243175512a03587462f109a1e08a50658f8c79594389c", tested=False),
+             "fba0c7c8550bcd30e3f243175512a03587462f109a1e08a50658f8c79594389c", tested=True),
 ]
 NEW_MAX_PACKET_SIZE = 0x08
 
